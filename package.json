@@ -1,0 +1,63 @@
+{
+  "name": "electric-night",
+  "displayName": "Electric Night",
+  "description": "A vibrant dark theme inspired by rave culture with electric neon colors - featuring hot pink accents, electric blue highlights, and neon green elements against deep black backgrounds for an energetic coding experience.",
+  "version": "1.0.0",
+  "publisher": "edasevar",
+  "author": {
+    "name": "edasevar",
+    "url": "https://github.com/edasevar"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/edasevar/electric-night#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edasevar/electric-night.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edasevar/electric-night/issues"
+  },
+  "engines": {
+    "vscode": "^1.102.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "neon",
+    "electric",
+    "vibrant",
+    "rave",
+    "night",
+    "pink",
+    "cyan",
+    "green",
+    "energetic",
+    "colorful"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Electric Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Electric Night-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.19.0"
+  },
+  "activationEvents": [],
+  "main": "./extension.js"
+}
